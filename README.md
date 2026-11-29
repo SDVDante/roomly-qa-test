@@ -1,4 +1,5 @@
 # Тестовое задание для QA Engineer
+> **Результаты выполнения:** отчёт о ручной проверке (чек-лист, дефекты, вопросы и допущения, итог автотестов) - [docs/manual-testing.pdf](docs/manual-testing.pdf) (версия в Word: [docs/manual-testing.docx](docs/manual-testing.docx)). Автотесты: [tests/test_booking.py](tests/test_booking.py).
 
 Тестируемая страница: <https://rcsi-science.github.io/demo-roomly/>
 
